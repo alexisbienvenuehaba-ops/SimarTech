@@ -1,0 +1,33 @@
+.Bienvenue{
+    font-style: italic;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 100px;
+    justify-content: center;
+    align-items: center;
+    margin-left: 400px;
+    margin-top: 30px;
+}
+.sante{
+    font-style: italic;
+    font-size: 20px;
+     margin-left: 780px
+}
+.simar{
+    display: inline-flex;
+}
+.SERVICES{
+    font-style: italic;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 50px;
+    justify-content: center;
+    align-items: center;
+    margin-left: 750px;
+    margin-top: 30px;
+}
+.ombre{
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2)
+}
+.conprime{
+    width: 2px;
+    height: 2px;
+}

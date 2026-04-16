@@ -1,0 +1,26 @@
+
+<form [formGroup]="form" (ngSubmit)="oneSubmit()">
+  <div>
+    <label for="Prenom" class="form-label">Prenom</label>
+    <input type="text" class="form-control" id="Prenom" placeholder="Saisisez votre prenom" name="Prenom" formControlName="Prenom">
+  </div>
+  <div >
+    <label for="Nom" class="form-label">Nom:</label>
+    <input type="text" class="form-control" id="Nom" placeholder="Saisisez votre Nom" name="Nom" formControlName="Nom">
+  </div>
+  <div >
+    <label for="Telephone" class="form-label">Telephone:</label>
+    <input type="number" class="form-control" id="Telephone" placeholder="Saisisez votre contact" name="contact" formControlName="Telephone">
+  </div>
+  <div >
+    <label for="Email" class="form-label">Email:</label>
+    <input type="email" class="form-control" id="Email" placeholder="Adress Email" name="Email" formControlName="Email">
+  </div>
+  <div >
+    <label for="description" class="form-label">description:</label>
+    <textarea type="description" class="form-control" id="description"  name="description" formControlName="description">
+    </textarea>    
+  </div>
+ 
+  <button type="submit" class="btn btn-primary" [disabled]="form.invalid">ENVOYER</button>
+</form>
